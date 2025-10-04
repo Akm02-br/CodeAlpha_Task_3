@@ -1,0 +1,197 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;          
+  max-width: 1200px;   
+  margin: auto;        
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+
+header {
+  background: #333;
+  color: white;
+  padding: 10px 0;
+}
+
+nav {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#home {
+  background: #f4f4f4;
+  padding: 100px 20px;
+}
+
+#home h2 span {
+  color: #007BFF;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #007BFF;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+
+.project {
+  background: #f9f9f9;
+  margin: 15px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  width: 80%;
+  border-radius: 5px;
+}
+
+
+form input, form textarea {
+  width: 80%;
+  padding: 10px;
+  margin: 10px auto;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 10px 20px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+
+footer {
+  background: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  section {
+    padding: 30px 10px;
+  }
+
+  form input, form textarea {
+    width: 95%;
+  }
+
+  .project {
+    width: 95%;
+  }
+  
+}
+
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark header,
+body.dark footer {
+  background: #222;
+}
+
+body.dark .btn {
+  background: #ff9800;
+}
+
+body.dark .project {
+  background: #1e1e1e;
+  border: 1px solid #444;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;           
+  justify-content: center;   
+  gap: 20px;                 
+}
+
+.skill {
+  background: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-align: center;
+  min-width: 100px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 20px 0;
+  border: 3px solid #007BFF;
+}

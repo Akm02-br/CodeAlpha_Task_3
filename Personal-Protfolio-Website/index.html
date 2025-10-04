@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+          <button id="darkModeToggle">🌙 Dark Mode</button>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <img src="profile.jpg" alt="My Photo" class="profile-img">
+    <h2>Hello, I'm <span>Mohammed Harris</span></h2>
+    <p>Aspiring Web Developer | Python Enthusiast | Fresher</p>
+    
+    <a href="resume.pdf" class="btn">Download Resume</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>I am a fresher passionate about web development and programming...</p>
+  </div>
+</section>
+
+
+  <!-- Skills Section -->
+<section id="skills">
+  <div class="container skills-container">
+    <div class="skill"><i class="fab fa-html5"></i>HTML</div>
+    <div class="skill"><i class="fab fa-css3-alt"></i>CSS</div>
+    <div class="skill"><i class="fab fa-js"></i>JavaScript</div>
+    <div class="skill"><i class="fab fa-python"></i>Python</div>
+    <div class="skill"><i class="fas fa-file-excel"></i>Excell</div>
+     <div class="skill"><i class="fas fa-file-word"></i>Ms Word</div>
+  </div>
+</section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+  <h2>Projects</h2>
+  <article class="project">
+    <h3>Inventory Management System</h3>
+    <p>A Python + SQLite project to manage shop stock and billing.</p>
+  </article>
+  <article class="project">
+    <h3>Portfolio Website</h3>
+    <p>A personal website to showcase my skills and projects.</p>
+  </article>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Mohammed Harris | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
